@@ -3,7 +3,7 @@ import { version as engineVersion, revision as engineRevision } from 'playcanvas
 
 import { version as appVersion } from '../../package.json';
 
-// Inline SVG for the SuperSplat logo
+// Inline SVG for the 仁谷3D图像生成器 logo
 const logoSvg = `
 <svg xmlns='http://www.w3.org/2000/svg' width="64" height="64" viewBox='64 64 384 384'>
   <path fill='#f26722' d='M129.83,217c9.75,0,17.64-7.9,17.64-17.64s-7.9-17.64-17.64-17.64-17.64,7.9-17.64,17.64,7.9,17.64,17.64,17.64Z'/>
@@ -77,7 +77,7 @@ class AboutPopup extends Container {
 
         const appName = new Label({
             id: 'about-app-name',
-            text: 'SuperSplat'
+            text: '仁谷3D图像生成器'
         });
 
         const appVersionLabel = new Label({

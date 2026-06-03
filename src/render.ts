@@ -160,7 +160,7 @@ const registerRenderEvents = (scene: Scene, events: Events) => {
 
             // construct filename
             const selected = events.invoke('selection') as Splat;
-            const filename = `${removeExtension(selected?.name ?? 'SuperSplat')}-image.png`;
+            const filename = `${removeExtension(selected?.name ?? '仁谷3D图像生成器')}-image.png`;
 
             // download
             downloadFile(arrayBuffer, filename);

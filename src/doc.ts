@@ -13,7 +13,7 @@ import { localize } from './ui/localization';
 type FilePickerAcceptType = unknown;
 
 const SuperFileType: FilePickerAcceptType[] = [{
-    description: 'SuperSplat document',
+    description: '仁谷文档',
     accept: {
         'application/x-supersplat': ['.ssproj']
     }
